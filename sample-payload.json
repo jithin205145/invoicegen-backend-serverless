@@ -1,0 +1,10 @@
+{
+  "invoiceId": "inv-0001",
+  "customerName": "Acme Corp",
+  "currency": "USD",
+  "items": [
+    { "desc": "Widget A", "qty": 2, "price": 10 },
+    { "desc": "Widget B", "qty": 1, "price": 20 }
+  ],
+  "total": 40
+}

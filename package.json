@@ -1,0 +1,36 @@
+{
+  "name": "invoicegen-backend-serverless",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "build": "tsc -p .",
+    "watch": "tsc -w",
+    "cdk": "cdk",
+    "synth": "cdk synth",
+    "deploy": "cdk deploy --require-approval never",
+    "diff": "cdk diff",
+    "destroy": "cdk destroy",
+    "lint": "echo 'No linter configured'",
+    "format": "echo 'No formatter configured'"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.30",
+  "@types/aws-lambda": "^8.10.131",
+    "@types/uuid": "^9.0.7",
+    "aws-cdk": "^2.146.0",
+    "constructs": "^10.3.0",
+    "esbuild": "^0.20.2",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.4.5"
+  },
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.588.0",
+    "@aws-sdk/client-s3": "^3.588.0",
+    "@aws-sdk/lib-dynamodb": "^3.588.0",
+    "aws-cdk-lib": "^2.146.0",
+    "pdfkit": "^0.15.0",
+    "source-map-support": "^0.5.21",
+    "uuid": "^9.0.1"
+  }
+}
